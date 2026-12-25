@@ -27,6 +27,22 @@
         {
             "name": "🇨🇳小  米",
             "url": "https://0.12yue.de5.net/tvbox/小米.json"
+        },
+        {
+            "name": "🇨🇳南  风",
+            "url": "https://0.12yue.de5.net/tvbox/南风.json"  
+        },
+        {
+            "name": "🇨🇳幸福年年",
+            "url": "https://0.12yue.de5.net/tvbox/幸福年年.json"  
+        },
+        {
+            "name": "🇨🇳裤佬线路",
+            "url": "https://0.12yue.de5.net/tvbox/裤佬线路.json"      
+        },
+        {
+            "name": "🇨🇳宝  盒",
+            "url": "https://0.12yue.de5.net/tvbox/宝盒.json"                 
         }
     ]
 }
