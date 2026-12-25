@@ -1,32 +1,32 @@
 {
     "urls": [
         {
-            "name": "Easy（主力）",
-            "url": "https://15318.kstore.space/easytv.jpg"
+            "name": "🇨🇳潇  洒",
+            "url": "https://0.12yue.de5.net/tvbox/潇洒.json"
         },
         {
-            "name": "Easy（备用）",
-            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
+            "name": "🇨🇳摸  鱼",
+            "url": "https://0.12yue.de5.net/tvbox/摸鱼.json"
         },
         {
-            "name": "防失联公众号：熵侦（shāng zhēn），此处无接口，2026-12-01更新",
-            "url": ""
+            "name": "🇨🇳嗷  呜",
+            "url": "https://0.12yue.de5.net/tvbox/嗷呜.json"
         },
         {
-            "name": "饭太硬",
-            "url": "http://www.饭太硬.cc/tv"
+            "name": "🇨🇳王二小",
+            "url": "https://0.12yue.de5.net/tvbox/王二小.json"
         },
         {
-            "name": "摸鱼儿",
-            "url": "http://www.y456y.com"
+            "name": "🇨🇳饭太硬",
+            "url": "https://0.12yue.de5.net/tvbox/饭太硬.json"
         },
         {
-            "name": "嗷呜",
-            "url": "http://www.嗷呜.cc/tv"
+            "name": "🇨🇳肥  猫",
+            "url": "https://0.12yue.de5.net/tvbox/肥猫.json"
         },
         {
-            "name": "哈基米",
-            "url": "https://17264.kstore.space/哈基米.png"
+            "name": "🇨🇳小  米",
+            "url": "https://0.12yue.de5.net/tvbox/小米.json"
         }
     ]
 }
